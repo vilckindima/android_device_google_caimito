@@ -150,7 +150,7 @@ system_ext/etc/init/mosey.rc
 system_ext/etc/permissions/privapp-permissions-com.google.android.mosey.xml
 system_ext/etc/vintf/manifest/manifest_mosey.xml
 system_ext/lib64/libmosey_daemon_ffi.so
-system_ext/priv-app/MoseyApp/MoseyApp.apk
+system_ext/priv-app/MoseyApp/MoseyApp.apk;PRESIGNED
 
 # Radio
 system_ext/etc/default-permissions/default-permissions-euiccpixel.xml
