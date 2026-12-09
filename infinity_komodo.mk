@@ -34,12 +34,6 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 INFINITY_MAINTAINER ?= vilckindima
 INFINITY_BUILD_TYPE := OFFICIAL
 WITH_GAPPS ?= true
-
-# Preinstall the presigned Google Messages APK from Pixel GMS.
-ifeq ($(WITH_GAPPS),true)
-PRODUCT_PACKAGES += PrebuiltBugle
-endif
-
 TARGET_HAS_UDFPS := true
 TARGET_SUPPORTS_QUICK_TAP := true
 # zumapro ships the stock Pixel face unlock HAL
